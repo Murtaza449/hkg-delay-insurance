@@ -4,7 +4,7 @@ How much should insurance against a delayed flight cost, and how much money must
 
 This project collects Hong Kong International Airport's flight records every day, predicts the chance of a long delay, prices a policy from it, and simulates the insurer's worst years.
 
-**Live dashboard:** *add link*
+**Live dashboard:** https://hkg-delay-insurance-abs2ln6tpdwxnajmkhxox7.streamlit.app/
 
 ## The policy
 
