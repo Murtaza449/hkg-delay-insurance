@@ -3,3 +3,4 @@ scikit-learn>=1.5
 matplotlib>=3.8
 ipykernel>=6
 pytest>=8
+streamlit>=1.40
