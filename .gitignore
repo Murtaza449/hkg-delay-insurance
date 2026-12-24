@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.tmp
+# Rebuilt from data/raw by collect_flights.py
+data/flights.db

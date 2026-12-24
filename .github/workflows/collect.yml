@@ -1,0 +1,34 @@
+name: Collect flight data
+
+on:
+  workflow_dispatch:        # adds a "Run workflow" button
+  schedule:
+    - cron: "37 20 * * *"   # 04:37 in Hong Kong, every day
+
+permissions:
+  contents: write
+
+concurrency: collect
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download flights
+        run: python collect_flights.py
+      - name: Save new data
+        if: always()        # keep what was downloaded even if some requests failed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d data/raw ]; then git add data/raw; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Add flight data"
+            git pull --rebase
+            git push
+          fi
