@@ -23,6 +23,12 @@ Figures use 39,320 passenger departures from 24 September to 23 December 2026.
 - **Bad days are shared:** on 23 October, 41 of 43 cancelled departures were bound for Taiwan as Typhoon Champi approached it.
 - **Typhoons dominate the risk:** adding direct typhoon hits raises the average premium from HK$24.06 to HK$29.65. Capital needed rises from HK$0.16m to HK$1.11m for an insurer selling about 10,000 policies a month.
 
+## Power BI dashboard
+
+![Power BI dashboard of Hong Kong flight delay costs](powerbi/dashboard.png)
+
+Built in Power BI Desktop from 39,789 departures, 24 September to 24 December 2026. Download `powerbi/hkg_delays.pbix` to explore it.
+
 ## How it works
 
 | File | Purpose |
